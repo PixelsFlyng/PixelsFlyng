@@ -20,9 +20,12 @@ A frantic 2D precision platformer: the character never stops running and keeps g
 
 **Main:** Godot · GDScript
 **Also:** C# · JavaScript · HTML/CSS · Supabase (PostgreSQL) · Unity · Unreal Engine 5 · Blender · Git
-**Learning:** Python and backend development ([Boot.dev](https://www.boot.dev))
 
-<a href="https://www.boot.dev/certificates/5b02e456-4e6c-446f-8fc6-63ac08c52ece"><img src="https://api.boot.dev/v1/static/certificate/5b02e456-4e6c-446f-8fc6-63ac08c52ece" alt="Boot.dev Introduction to Python Course certificate"></a>
+## 📚 Currently learning
+
+I'm following the **Backend Developer Path** on [Boot.dev](https://www.boot.dev) to add Python and backend development to my game dev skills.
+
+[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/5b02e456-4e6c-446f-8fc6-63ac08c52ece)](https://www.boot.dev/certificates/5b02e456-4e6c-446f-8fc6-63ac08c52ece)
 
 ## 🧰 Other things I've built
 
