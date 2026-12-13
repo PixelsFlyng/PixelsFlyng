@@ -22,7 +22,7 @@ A frantic 2D precision platformer: the character never stops running and keeps g
 **Also:** C# · JavaScript · HTML/CSS · Supabase (PostgreSQL) · Unity · Unreal Engine 5 · Blender · Git
 **Learning:** Python and backend development ([Boot.dev](https://www.boot.dev))
 
-<a href="https://www.boot.dev/certificates/5b02e456-4e6c-446f-8fc6-63ac08c52ece"><img src="https://api.boot.dev/v1/static/certificate/5b02e456-4e6c-446f-8fc6-63ac08c52ece" alt="Boot.dev Introduction to Python Course certificate" width="320"></a>
+<a href="https://www.boot.dev/certificates/5b02e456-4e6c-446f-8fc6-63ac08c52ece"><img src="https://api.boot.dev/v1/static/certificate/5b02e456-4e6c-446f-8fc6-63ac08c52ece" alt="Boot.dev Introduction to Python Course certificate"></a>
 
 ## 🧰 Other things I've built
 
