@@ -26,6 +26,7 @@ A frantic 2D precision platformer: the character never stops running and keeps g
 I'm following the **Backend Developer Path** on [Boot.dev](https://www.boot.dev) to add Python and backend development to my game dev skills.
 
 [![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/5b02e456-4e6c-446f-8fc6-63ac08c52ece)](https://www.boot.dev/certificates/5b02e456-4e6c-446f-8fc6-63ac08c52ece)
+[![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/9ecf0aba-eba2-44bc-b09e-256e0d69790c)](https://www.boot.dev/certificates/9ecf0aba-eba2-44bc-b09e-256e0d69790c)
 
 ## 🧰 Other things I've built
 
