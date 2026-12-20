@@ -27,6 +27,7 @@ I'm following the **Backend Developer Path** on [Boot.dev](https://www.boot.dev)
 
 [![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/5b02e456-4e6c-446f-8fc6-63ac08c52ece)](https://www.boot.dev/certificates/5b02e456-4e6c-446f-8fc6-63ac08c52ece)
 [![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/9ecf0aba-eba2-44bc-b09e-256e0d69790c)](https://www.boot.dev/certificates/9ecf0aba-eba2-44bc-b09e-256e0d69790c)
+[![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/12d8de40-f189-416d-b5af-e25720a85d1b)](https://www.boot.dev/certificates/12d8de40-f189-416d-b5af-e25720a85d1b)
 
 ## 🧰 Other things I've built
 
